@@ -3,7 +3,7 @@
 つなそらグループは、Webサービスやツールの開発・運用を行うグループです。
 
 旧・ここなつグループ（Kokonatsu Group）から改名しました。既存のリポジトリや識別子には、互換性のため旧名 `kokonatsu` が残っているものがあります。
-旧組織: @kokonatsu-group
+旧組織: [@kokonatsu-group](https://github.com/kokonatsu-group)
 
 ## この組織について
 
